@@ -43,6 +43,12 @@ export const productHighlights: ProductHighlight[] = [
     href: "https://apps.apple.com/us/app/chew-track-i/id6813095078",
   },
   {
+    title: "mini-Chew-Track-I",
+    tagline:
+      "Chewing paced by speech synthesis — a guided chew regimen for Apple Watch.",
+    href: "https://apps.apple.com/us/app/mini-chew-track-i/id6839631054",
+  },
+  {
     title: "Rosary-Track-I",
     tagline: "A rosary app unlike any other.",
     href: "https://apps.apple.com/us/app/rosary-track-i/id6758733703",
