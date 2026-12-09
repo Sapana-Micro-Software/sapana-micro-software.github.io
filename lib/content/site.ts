@@ -54,6 +54,11 @@ export const productHighlights: ProductHighlight[] = [
     href: "https://apps.apple.com/us/app/rosary-track-i/id6758733703",
   },
   {
+    title: "Rosary-Track-I",
+    tagline: "A rosary app unlike any other — for Google(TM) Android(TM).",
+    href: "https://play.google.com/store/apps/details?id=com.sapanamicro.rosary_track_i",
+  },
+  {
     title: "mini-Rosary-Track-I",
     tagline: "Smallest form-factor rosary for Apple Watch.",
     href: "https://apps.apple.com/us/app/mini-rosary-track-i/id6814255250?platform=watch",
